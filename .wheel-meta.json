@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1149,
+  "structure": "umbrella",
+  "slug": "roofingcontractorstampa-157",
+  "project": "roof-repair-tampa-faq-1f56189bc776616233ae106d1cc9b31d8136b63f",
+  "parent_t1_ref": "roofingcontractorstampa-013",
+  "node_role": "buffer",
+  "money_target": "roofingcontractorstampa.com",
+  "primary_kw": "roof repair tampa faq",
+  "intended_url": "https://sites-e470-2.web.app/roof-repair-tampa-faq-1f56189bc776616233ae106d1cc9b31d8136b63f/",
+  "tier": "T2",
+  "writeback_nonce": "9e9da7ca8fd012d8",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/roof-repair-tampa/",
+      "anchor": "Roof Repair Tampa: A Practical Homeowner Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
